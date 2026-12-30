@@ -17,6 +17,7 @@ rotina para comparar métricas.
 | [`src/Yolo8.ipynb`](src/Yolo8.ipynb)                                                 | Experimento de detecção com YOLOv8.                                          |
 | [`src/Yolo11.ipynb`](src/Yolo11.ipynb)                                               | Experimento de detecção com YOLO11.                                          |
 | [`src/Avaliacao_Metricas_Faster_SSD.ipynb`](src/Avaliacao_Metricas_Faster_SSD.ipynb) | Cálculo e visualização de métricas para os resultados de Faster R-CNN e SSD. |
+| [`src/Comparacao_Deteccoes.ipynb`](src/Comparacao_Deteccoes.ipynb)                   | Comparação visual das detecções de YOLOv8, SSD e Faster R-CNN na mesma foto. |
 | [`src/utils.ipynb`](src/utils.ipynb)                                                 | Utilitários e verificações auxiliares para os experimentos.                  |
 | [`src/yolo_metrics.py`](src/yolo_metrics.py)                                         | Implementação reutilizável de métricas e gráficos no estilo YOLOv5.          |
 | [`conversion/COCO to YOLO.pdf`](conversion/COCO%20to%20YOLO.pdf)                     | Guia de conversão de anotações do formato COCO para YOLO.                    |
